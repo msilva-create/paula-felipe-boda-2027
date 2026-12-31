@@ -1,0 +1,8 @@
+{
+  "name":"paula-felipe-boda-2027",
+  "version":"1.0.0",
+  "type":"module",
+  "private":true,
+  "scripts":{"build":"node scripts/build.mjs","test":"npm run build && node --test scripts/test.mjs","deploy":"npm run build && wrangler deploy"},
+  "devDependencies":{"wrangler":"^4.45.0"}
+}
